@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "agent": {
+    "name": "Adrianna Wigzell",
+    "title": "REALTOR®",
+    "brokerage": "eXp Realty in Oregon",
+    "phone": "541-285-8217",
+    "url": "https://adriannawigzell.exprealty.com/"
+  },
+  "theme": {
+    "accent": "#c9922e"
+  },
+  "property": {
+    "mls": "355146663",
+    "status": "Active",
+    "address": "11490 SW Crown Dr #2",
+    "city": "King City",
+    "state": "OR",
+    "zip": "97224",
+    "price": 149900,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 771,
+    "built": 1967,
+    "type": "Condo",
+    "hoa": 453,
+    "blurb": "A single-level 771 sq ft condo in the King City Civic Association — one bedroom, one bath, a new vinyl slider to a private patio, and a park-greenbelt view.",
+    "features": [
+      "Private patio + green space",
+      "55+ community: golf, pool, clubhouse",
+      "Carport available · park view",
+      "HOA covers water, sewer, cable, internet"
+    ],
+    "url": "https://adriannawigzell.exprealty.com/property/65-355146663-11490-sw-crown-dr-2-king-city-OR-97224"
+  },
+  "hero": "../assets/listing/listing-01.png",
+  "plan": {
+    "image": "../assets/listing/listing-32.png",
+    "note": "Floor plan by CubiCasa. Measurements deemed highly reliable but not guaranteed.",
+    "mask": [
+      {
+        "x": 2.2,
+        "y": 46.5,
+        "w": 3.8,
+        "h": 6.5
+      },
+      {
+        "x": 94.6,
+        "y": 46.8,
+        "w": 3.8,
+        "h": 4.6
+      }
+    ]
+  },
+  "tour": {
+    "type": "rooms",
+    "walkthroughUrl": "../tour.html",
+    "embedUrl": ""
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living Room",
+      "size": "18'9\" x 12'4\"",
+      "plan": {
+        "x": 27.1,
+        "y": 69
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-03.png",
+          "caption": "Living room toward the patio slider"
+        },
+        {
+          "src": "../assets/listing/listing-04.png",
+          "caption": "Living room, park-greenbelt view"
+        },
+        {
+          "src": "../assets/listing/listing-07.png",
+          "caption": "Living room toward the hall"
+        }
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Dining Area",
+      "size": "7'10\" x 8'0\"",
+      "plan": {
+        "x": 14.2,
+        "y": 33.5
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-08.png",
+          "caption": "Dining area and patio slider"
+        },
+        {
+          "src": "../assets/listing/listing-09.png",
+          "caption": "Dining area"
+        },
+        {
+          "src": "../assets/listing/listing-10.png",
+          "caption": "Dining area toward the kitchen"
+        },
+        {
+          "src": "../assets/listing/listing-11.png",
+          "caption": "Dining window"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "size": "10'7\" x 7'9\"",
+      "plan": {
+        "x": 36.5,
+        "y": 33
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-12.png",
+          "caption": "Kitchen"
+        },
+        {
+          "src": "../assets/listing/listing-13.png",
+          "caption": "Kitchen counters and dishwasher"
+        },
+        {
+          "src": "../assets/listing/listing-14.png",
+          "caption": "Kitchen sink and breakfast nook"
+        },
+        {
+          "src": "../assets/listing/listing-15.png",
+          "caption": "Range and refrigerator"
+        },
+        {
+          "src": "../assets/listing/listing-16.png",
+          "caption": "Kitchen toward the window"
+        },
+        {
+          "src": "../assets/listing/listing-17.png",
+          "caption": "Pantry shelving"
+        }
+      ]
+    },
+    {
+      "id": "foyer",
+      "name": "Foyer",
+      "size": "6'2\" x 4'3\"",
+      "plan": {
+        "x": 57.6,
+        "y": 65.5
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-02.png",
+          "caption": "Front entry"
+        },
+        {
+          "src": "../assets/listing/listing-05.png",
+          "caption": "Foyer from the living room"
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Hall",
+      "size": "3'5\" x 5'7\"",
+      "plan": {
+        "x": 68.7,
+        "y": 47
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-06.png",
+          "caption": "Hall to the bedroom"
+        },
+        {
+          "src": "../assets/listing/listing-20.png",
+          "caption": "Hall closets"
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "size": "14'3\" x 9'11\"",
+      "plan": {
+        "x": 67,
+        "y": 38
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-18.png",
+          "caption": "Bedroom"
+        },
+        {
+          "src": "../assets/listing/listing-19.png",
+          "caption": "Bedroom closets"
+        },
+        {
+          "src": "../assets/listing/listing-21.png",
+          "caption": "Bedroom window and closets"
+        }
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "Bath",
+      "size": "9'1\" x 4'6\"",
+      "plan": {
+        "x": 80.7,
+        "y": 66
+      },
+      "photos": [
+        {
+          "src": "../assets/listing/listing-22.png",
+          "caption": "Bathroom"
+        }
+      ]
+    },
+    {
+      "id": "patio",
+      "name": "Patio",
+      "size": "",
+      "plan": null,
+      "photos": [
+        {
+          "src": "../assets/listing/listing-23.png",
+          "caption": "Private covered patio"
+        },
+        {
+          "src": "../assets/listing/listing-24.png",
+          "caption": "Patio with greenbelt beyond"
+        }
+      ]
+    },
+    {
+      "id": "grounds",
+      "name": "Grounds",
+      "size": "",
+      "plan": null,
+      "photos": [
+        {
+          "src": "../assets/listing/listing-25.png",
+          "caption": "Building rear"
+        },
+        {
+          "src": "../assets/listing/listing-26.png",
+          "caption": "Patio side of the building"
+        },
+        {
+          "src": "../assets/listing/listing-27.png",
+          "caption": "Community green"
+        },
+        {
+          "src": "../assets/listing/listing-28.png",
+          "caption": "Community patio"
+        },
+        {
+          "src": "../assets/listing/listing-29.png",
+          "caption": "Pond and gardens"
+        },
+        {
+          "src": "../assets/listing/listing-30.png",
+          "caption": "Building front"
+        },
+        {
+          "src": "../assets/listing/listing-31.png",
+          "caption": "Front entry walk"
+        }
+      ]
+    }
+  ]
+}
