@@ -5,7 +5,7 @@ hotspot on the floor plan, and glide into that room's photos. Everything about a
 `template.js` / `template.css` never change per listing.
 
 Run: `python3 -m http.server` from the repo root, then open `http://localhost:8000/template/`.
-`?data=other.json` loads a different listing file.
+`?data=other.json` loads a different listing file; a plain `#name` hash loads `name.json` (e.g. `index.html#multiunit`).
 
 ## How the transitions work
 
@@ -46,3 +46,12 @@ image and clip file exists. A red box lists problems; a green pill means the lis
 3. Place hotspots: for each room set `plan.x` / `plan.y` (percent from the top-left of the plan image).
 4. Set `building.crop`, `plan.crop`, `viewer.photoCrop` and `plan.mask` only as needed to hide borders and stray UI.
 5. Optionally add clips. Load the page and fix whatever the validator reports.
+
+## Multiple units
+
+`multiunit.json` is a **test fixture**, not a real listing: Unit #2 is the real condo, and Test Unit #1 and #3 are
+labelled placeholders that reuse its layout and photos with different specs, prices and statuses. It shows what a
+multi-unit listing needs: one `building.zones[]` entry and one `units{}` entry per unit. Each unit can have its own
+plan, rooms, price and status (Active / Reserved / Sold), and hovering a zone shows that unit's card. On touch devices
+the first tap selects a zone and the second enters it. A tower works the same way, with one thin zone per floor.
+The validator warns if two zones overlap.

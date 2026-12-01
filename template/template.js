@@ -6,7 +6,8 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var app = $('app');
-  var DATA_URL = new URLSearchParams(location.search).get('data') || 'listing.json';
+  var DATA_URL = new URLSearchParams(location.search).get('data') ||
+    (/^#[a-z0-9-]+$/.test(location.hash) ? location.hash.slice(1) + '.json' : 'listing.json');
   var D, UNITS = {}, ZONES = [], CLIPS = {};
   var state = { view: 'building', zone: null, unit: null, room: null, idx: 0, busy: false, hover: null };
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49,6 +50,11 @@
       if (!rectOk(z.rect)) e.push(t + ': rect needs x, y, w, h from 0 to 100 (percent of the building image)');
     });
 
+    var zs = (b.zones || []).filter(function (z) { return rectOk(z.rect); });
+    zs.forEach(function (a, i) { zs.slice(i + 1).forEach(function (c, k) {
+      var A = a.rect, B = c.rect;
+      if (A.x < B.x + B.w && B.x < A.x + A.w && A.y < B.y + B.h && B.y < A.y + A.h) w.push('building.zones[' + i + '] and [' + (i + 1 + k) + '] overlap, so the one drawn later will win the hover');
+    }); });
     Object.keys(units).forEach(function (uid) {
       var u = units[uid], t = 'units.' + uid;
       need(u.plan && u.plan.image, t + '.plan.image is required');
@@ -145,9 +151,14 @@
     var W = bImg.naturalWidth, H = bImg.naturalHeight;
     return { x: z.rect.x / 100 * W, y: z.rect.y / 100 * H, w: z.rect.w / 100 * W, h: z.rect.h / 100 * H };
   }
+  function zonesUnion() { // bounding box of every zone, in image pixels
+    var a = ZONES.map(zonePx), x0 = Math.min.apply(null, a.map(function (r) { return r.x; })), y0 = Math.min.apply(null, a.map(function (r) { return r.y; }));
+    var x1 = Math.max.apply(null, a.map(function (r) { return r.x + r.w; })), y1 = Math.max.apply(null, a.map(function (r) { return r.y + r.h; }));
+    return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+  }
   function buildingRest() {
-    var r = cropPx(bImg, D.building.crop), z = zonePx(ZONES[0]), vw = innerWidth, vh = innerHeight;
-    if (portrait()) { // phones: fit the first zone across the screen and letterbox, instead of cropping it
+    var r = cropPx(bImg, D.building.crop), z = zonesUnion(), vw = innerWidth, vh = innerHeight;
+    if (portrait()) { // phones: fit all the zones across the screen and letterbox, instead of cropping them
       var s = Math.min(Math.max(vw / r.w, vh / r.h), vw * 0.94 / z.w);
       return { s: s, tx: vw / 2 - (z.x + z.w / 2) * s, ty: vh * 0.4 - (z.y + z.h / 2) * s };
     }
@@ -214,7 +225,7 @@
       n.setAttribute('rx', 6); n.setAttribute('class', 'zone'); n.setAttribute('tabindex', '0'); n.setAttribute('role', 'button');
       n.setAttribute('aria-label', 'Explore ' + z.label);
       n.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch' && state.view === 'building' && !state.busy) setHover(z); });
-      n.addEventListener('focus', function () { if (state.view === 'building') setHover(z); });
+      n.addEventListener('focus', function () { if (state.view === 'building' && n.matches(':focus-visible')) setHover(z); }); // keyboard only: a tap also focuses, and would count as the first of two taps
       n.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterUnit(z); } });
       n.addEventListener('click', function () {
         if (state.view !== 'building' || state.busy) return;
@@ -238,7 +249,8 @@
     $('ztEnter').textContent = 'Enter ' + (z.label || u.name);
     if (!portrait() && curB) {
       var r = zonePx(z), x = (r.x + r.w) * curB.s + curB.tx + 14, y = (r.y + r.h / 2) * curB.s + curB.ty - 90;
-      x = Math.min(x, innerWidth - 310); y = Math.max(70, Math.min(y, innerHeight - 260));
+      if (x + 290 > innerWidth - 12) x = r.x * curB.s + curB.tx - 290 - 14; // no room on the right: sit left of the zone
+      x = Math.max(12, Math.min(x, innerWidth - 302)); y = Math.max(70, Math.min(y, innerHeight - 260));
       tag.style.left = x + 'px'; tag.style.top = y + 'px';
     }
     tag.classList.add('on');
@@ -250,6 +262,15 @@
     if (z) { z.el.classList.add('on'); showTag(z); } else tag.classList.remove('on');
   }
   $('ztEnter').addEventListener('click', function () { if (state.hover) enterUnit(state.hover); });
+  var leaveTimer = null;
+  var armLeave = function () { if (ZONES.length < 2 || coarse) return; clearTimeout(leaveTimer); leaveTimer = setTimeout(function () { if (state.view === 'building' && !state.busy) setHover(null); }, 350); };
+  var cancelLeave = function () { clearTimeout(leaveTimer); };
+  zonesEl.addEventListener('pointerleave', armLeave);
+  tag.addEventListener('pointerenter', cancelLeave);
+  tag.addEventListener('pointerleave', armLeave);
+  // the overlay spans the whole photo, so pointer-over-empty-space (not a zone) is what counts as leaving
+  zonesEl.addEventListener('pointermove', function (e) { if (e.target === zonesEl) armLeave(); else cancelLeave(); });
+  bLayer.addEventListener('click', function (e) { if (e.target === bLayer || e.target === bImg) { if (ZONES.length > 1) setHover(null); } });
 
   /* =============== unit UI =============== */
   function buildUnitUI(u, z) {
