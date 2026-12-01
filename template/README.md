@@ -1,32 +1,48 @@
-# Listing tour template (test)
+# Listing tour template (Solenne-style)
 
-A data-driven listing page: **overview → floor plan → room photos**, plus optional links to a 3D walkthrough or a
-hosted 3D scan. Everything about the property lives in `listing.json`; `template.js` / `template.css` never change
-per listing. This folder is a validity test of the template using the 11490 SW Crown Dr #2 listing.
+A data-driven listing experience: **building → unit floor plan → room**. Hover the building, push into the unit, tap a
+hotspot on the floor plan, and glide into that room's photos. Everything about a listing lives in `listing.json`;
+`template.js` / `template.css` never change per listing.
 
 Run: `python3 -m http.server` from the repo root, then open `http://localhost:8000/template/`.
-Use `?data=other.json` to load a different listing file.
+`?data=other.json` loads a different listing file.
 
-## listing.json
+## How the transitions work
+
+Each view is an image on a pixel-sized plane moved with CSS transforms.
+
+| Step | With a clip | Without a clip (code fallback) |
+|---|---|---|
+| Building → unit | camera pushes into the zone, then the clip plays | push-in, then the plan dives in and dissolves |
+| Unit → room | clip for that room plays | camera dives toward the hotspot while the photo settles in |
+| Back | reverse clip (`rev`) | dissolve out / ease back |
+
+Clips are optional per step. A real existing home normally uses no clips (real photos only). A pre-construction project
+can add rendered fly-throughs the same way, one file per step.
+
+## listing.json (schemaVersion 2)
 
 | Key | Notes |
 |---|---|
-| `agent`, `property`, `theme.accent` | Header, overview card, brand colour |
-| `hero` | Exterior photo for the overview |
-| `plan.image` | Floor plan image. `plan.mask[]` = `{x,y,w,h}` percent rects painted white to hide artifacts baked into the image |
-| `rooms[]` | `{id, name, size, plan:{x,y}\|null, photos:[{src,caption}]}`. `x`/`y` are **percent of the plan image**. `plan: null` = no hotspot (patio, grounds) but still listed |
-| `tour.type` | `rooms` (this viewer), `walkthrough`, or `embed` |
-| `tour.walkthroughUrl` | Shows a "3D Walkthrough" button (here: the existing `tour.html`) |
-| `tour.embedUrl` | Shows a "3D Scan" button that opens the URL (Matterport, etc.) in a full-screen frame |
+| `agent`, `property`, `theme.accent` | Header, hover card, panel, brand colour |
+| `viewer.photoCrop` | `{x,y,w,h}` percent. Crops borders, watermarks and baked-in gallery arrows off every room photo |
+| `building.image`, `building.crop`, `building.alt` | The "tower" layer: an exterior photo or render |
+| `building.zones[]` | `{unit, label, rect:{x,y,w,h}}`, percent of the building image. One zone per unit (a tower has one per floor) |
+| `units{id}` | `name`, optional `beds/baths/sqft/price/status/copy` (each falls back to `property`), `plan`, `rooms[]` |
+| `units.*.plan` | `image`, `crop` (percent, trims the view), `mask[]` (percent rects painted white over artifacts), `note` |
+| `units.*.rooms[]` | `{id, name, size, plan:{x,y}\|null, photos:[{src,caption}]}`. `x`/`y` are percent of the plan image. `plan: null` = no hotspot (patio, grounds) but still listed |
+| `clips{}` | Optional. Keys: `<unitId>_enter` and `<unitId>_<roomId>`. Values: `{src, rev, rate}` |
+| `tour.walkthroughUrl` / `tour.embedUrl` | "3D Walkthrough" link (e.g. the repo's `tour.html`) / "3D Scan" overlay (Matterport etc.) |
 
 ## Validation
 
-On load the page checks the JSON (required fields, duplicate room ids, hotspot ranges, tour settings) and that every
-image loads. A red box lists problems; a green pill means the listing is valid.
+On load the page checks the JSON (required fields, zone→unit links, rect and hotspot ranges, clip keys) and that every
+image and clip file exists. A red box lists problems; a green pill means the listing is valid.
 
 ## New listing checklist
 
-1. Copy `listing.json`; replace photos and the plan image.
-2. Open the plan image and set each room's `plan.x` / `plan.y` (percent from the top-left).
-3. Add `plan.mask` rects only if the plan image has stray UI artifacts.
-4. Load the page; fix whatever the validator reports.
+1. Copy `listing.json`; swap in the building photo, floor plan and room photos.
+2. Draw the zone: set `building.zones[0].rect` around the unit's entrance or floor (percent of the building image).
+3. Place hotspots: for each room set `plan.x` / `plan.y` (percent from the top-left of the plan image).
+4. Set `building.crop`, `plan.crop`, `viewer.photoCrop` and `plan.mask` only as needed to hide borders and stray UI.
+5. Optionally add clips. Load the page and fix whatever the validator reports.
