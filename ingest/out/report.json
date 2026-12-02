@@ -10,6 +10,59 @@
     "plan found automatically: listing-32.png (p=1.00)",
     "borders {'top': 2.3, 'bottom': 2.3, 'left': 0.7, 'right': 0.7}; gallery overlay {'left': {'x': 3.2, 'y': 48.5, 'w': 1.5, 'h': 3.2}, 'right': {'x': 95.4, 'y': 48.5, 'w': 1.5, 'h': 3.2}}; watermark ends at 5.7%"
   ],
+  "items": [
+    {
+      "id": "size-repaired:bedroom",
+      "type": "size-repaired",
+      "step": "plan",
+      "text": "Bedroom: size 14'3\" x 9'11\" was reconstructed from a misread; please check it",
+      "room": "bedroom"
+    },
+    {
+      "id": "photo-unsure:listing-06.png",
+      "type": "photo-unsure",
+      "step": "photos",
+      "text": "listing-06.png: unsure between hall and living",
+      "file": "listing-06.png",
+      "options": [
+        "hall",
+        "living"
+      ]
+    },
+    {
+      "id": "photo-unsure:listing-10.png",
+      "type": "photo-unsure",
+      "step": "photos",
+      "text": "listing-10.png: unsure between living and hall",
+      "file": "listing-10.png",
+      "options": [
+        "living",
+        "hall"
+      ]
+    },
+    {
+      "id": "photo-unsure:listing-23.png",
+      "type": "photo-unsure",
+      "step": "photos",
+      "text": "listing-23.png: unsure between patio and foyer",
+      "file": "listing-23.png",
+      "options": [
+        "patio",
+        "foyer"
+      ]
+    },
+    {
+      "id": "photo-unsure:listing-26.png",
+      "type": "photo-unsure",
+      "step": "photos",
+      "text": "listing-26.png: unsure between exterior and patio",
+      "file": "listing-26.png",
+      "options": [
+        "exterior",
+        "patio"
+      ]
+    }
+  ],
   "assign": {
     "listing-01.png": {
       "room": "exterior",

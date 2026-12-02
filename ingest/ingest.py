@@ -213,7 +213,12 @@ def find_number(path, number):
 
 
 def build(photo_dir, meta, plan_path=None, prefix=''):
-    report = dict(review=[], notes=[])
+    report = dict(review=[], notes=[], items=[])
+
+    def flag(kind, step, text, **kw):
+        """a thing for a person to check. `items` is the structured form the editor reads; `review` is the same in plain text."""
+        report['review'].append(text)
+        report['items'].append(dict(id=kind + ':' + str(kw.get('file') or kw.get('room') or ''), type=kind, step=step, text=text, **kw))
     files = load_photos(photo_dir)
     clip = Clip()
     img_emb = clip.images(files)
@@ -268,12 +273,12 @@ def build(photo_dir, meta, plan_path=None, prefix=''):
     masks = [dict(x=round(max(0, b['x'] - px_), 1), y=round(max(0, b['y'] - py_), 1), w=round(b['w'] + 2 * px_, 1), h=round(b['h'] + 2 * py_, 1)) for b in ui.values()]
     plan_rooms = read_plan(plan)
     if not plan_rooms:
-        report['review'].append('no room labels could be read from the plan')
+        flag('plan-unreadable', 'plan', 'No room labels could be read from the plan', blocking=True)
     for r in plan_rooms:
         if not r['size']:
-            report['review'].append(f"{r['name']}: no printed size found next to the label")
+            flag('size-missing', 'plan', f"{r['name']}: no printed size found next to the label", room=r['kind'])
         elif r['repaired']:
-            report['review'].append(f"{r['name']}: size {r['size']} was reconstructed from a misread; please check it")
+            flag('size-repaired', 'plan', f"{r['name']}: size {r['size']} was reconstructed from a misread; please check it", room=r['kind'])
 
     # 5. photos -> rooms. Classes are the plan's room kinds plus exterior / patio / grounds.
     kinds = []
@@ -288,7 +293,7 @@ def build(photo_dir, meta, plan_path=None, prefix=''):
         assign[f] = (labels[int(order[0])], float(p[order[0]]))
         margin[f] = float(p[order[0]] - p[order[1]])
         if margin[f] < 0.25:
-            report['review'].append(f"{os.path.basename(f)}: unsure between {labels[int(order[0])]} and {labels[int(order[1])]}")
+            flag('photo-unsure', 'photos', f"{os.path.basename(f)}: unsure between {labels[int(order[0])]} and {labels[int(order[1])]}", file=os.path.basename(f), options=[labels[int(order[0])], labels[int(order[1])]])
 
     def rel(f):
         return prefix + os.path.basename(f)
@@ -305,8 +310,8 @@ def build(photo_dir, meta, plan_path=None, prefix=''):
     if hero is None:
         hero = ext[0] if ext else photos[0]
         if not ext:
-            report['review'].append('no exterior photo found; used the first photo as the building')
-        report['review'].append('street number not found on any building photo; zone centred as a guess. Drag it onto the unit.')
+            flag('building-photo', 'building', 'No exterior photo found; used the first photo as the building')
+        flag('zone-guess', 'building', 'Street number not found on any building photo; the zone is a guess. Drag it onto the unit.')
         centre = (photo_crop['x'] + photo_crop['w'] / 2, photo_crop['y'] + photo_crop['h'] / 2)
     zone = dict(x=round(max(0, centre[0] - 18.5), 1), y=round(max(0, centre[1] - 22), 1), w=37, h=44)
 
@@ -314,7 +319,7 @@ def build(photo_dir, meta, plan_path=None, prefix=''):
     for r in plan_rooms:
         ph = [f for f in photos if assign[f][0] == r['kind']]
         if not ph:
-            report['review'].append(f"plan room '{r['name']}' has no photos")
+            flag('room-empty', 'photos', f"Plan room '{r['name']}' has no photos", room=r['kind'])
             continue
         rooms.append(dict(id=r['kind'], name=r['name'], size=r['size'], plan=dict(x=r['x'], y=r['y']), photos=[dict(src=rel(f)) for f in ph]))
     for key, name in (('patio', 'Patio'), ('grounds', 'Grounds')):
