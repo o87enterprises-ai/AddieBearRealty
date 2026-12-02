@@ -1,0 +1,230 @@
+{
+  "review": [
+    "Bedroom: size 14'3\" x 9'11\" was reconstructed from a misread; please check it",
+    "listing-06.png: unsure between hall and living",
+    "listing-10.png: unsure between living and hall",
+    "listing-23.png: unsure between patio and foyer",
+    "listing-26.png: unsure between exterior and patio"
+  ],
+  "notes": [
+    "plan found automatically: listing-32.png (p=1.00)",
+    "borders {'top': 2.3, 'bottom': 2.3, 'left': 0.7, 'right': 0.7}; gallery overlay {'left': {'x': 3.2, 'y': 48.5, 'w': 1.5, 'h': 3.2}, 'right': {'x': 95.4, 'y': 48.5, 'w': 1.5, 'h': 3.2}}; watermark ends at 5.7%"
+  ],
+  "assign": {
+    "listing-01.png": {
+      "room": "exterior",
+      "p": 0.98,
+      "margin": 0.96
+    },
+    "listing-02.png": {
+      "room": "foyer",
+      "p": 1.0,
+      "margin": 1.0
+    },
+    "listing-03.png": {
+      "room": "living",
+      "p": 0.69,
+      "margin": 0.55
+    },
+    "listing-04.png": {
+      "room": "living",
+      "p": 0.83,
+      "margin": 0.74
+    },
+    "listing-05.png": {
+      "room": "living",
+      "p": 0.51,
+      "margin": 0.32
+    },
+    "listing-06.png": {
+      "room": "hall",
+      "p": 0.47,
+      "margin": 0.2
+    },
+    "listing-07.png": {
+      "room": "living",
+      "p": 0.64,
+      "margin": 0.5
+    },
+    "listing-08.png": {
+      "room": "living",
+      "p": 0.65,
+      "margin": 0.48
+    },
+    "listing-09.png": {
+      "room": "dining",
+      "p": 0.73,
+      "margin": 0.65
+    },
+    "listing-10.png": {
+      "room": "living",
+      "p": 0.32,
+      "margin": 0.08
+    },
+    "listing-11.png": {
+      "room": "dining",
+      "p": 0.92,
+      "margin": 0.85
+    },
+    "listing-12.png": {
+      "room": "kitchen",
+      "p": 0.99,
+      "margin": 0.98
+    },
+    "listing-13.png": {
+      "room": "kitchen",
+      "p": 0.99,
+      "margin": 0.99
+    },
+    "listing-14.png": {
+      "room": "kitchen",
+      "p": 0.95,
+      "margin": 0.93
+    },
+    "listing-15.png": {
+      "room": "kitchen",
+      "p": 0.97,
+      "margin": 0.95
+    },
+    "listing-16.png": {
+      "room": "kitchen",
+      "p": 0.95,
+      "margin": 0.91
+    },
+    "listing-17.png": {
+      "room": "kitchen",
+      "p": 0.88,
+      "margin": 0.8
+    },
+    "listing-18.png": {
+      "room": "bedroom",
+      "p": 0.97,
+      "margin": 0.96
+    },
+    "listing-19.png": {
+      "room": "bedroom",
+      "p": 0.82,
+      "margin": 0.65
+    },
+    "listing-20.png": {
+      "room": "hall",
+      "p": 0.92,
+      "margin": 0.88
+    },
+    "listing-21.png": {
+      "room": "bedroom",
+      "p": 0.83,
+      "margin": 0.71
+    },
+    "listing-22.png": {
+      "room": "bath",
+      "p": 1.0,
+      "margin": 1.0
+    },
+    "listing-23.png": {
+      "room": "patio",
+      "p": 0.39,
+      "margin": 0.14
+    },
+    "listing-24.png": {
+      "room": "patio",
+      "p": 0.93,
+      "margin": 0.89
+    },
+    "listing-25.png": {
+      "room": "exterior",
+      "p": 0.75,
+      "margin": 0.63
+    },
+    "listing-26.png": {
+      "room": "exterior",
+      "p": 0.48,
+      "margin": 0.12
+    },
+    "listing-27.png": {
+      "room": "grounds",
+      "p": 0.94,
+      "margin": 0.91
+    },
+    "listing-28.png": {
+      "room": "grounds",
+      "p": 0.82,
+      "margin": 0.64
+    },
+    "listing-29.png": {
+      "room": "grounds",
+      "p": 1.0,
+      "margin": 0.99
+    },
+    "listing-30.png": {
+      "room": "exterior",
+      "p": 0.95,
+      "margin": 0.91
+    },
+    "listing-31.png": {
+      "room": "exterior",
+      "p": 0.99,
+      "margin": 0.97
+    }
+  },
+  "plan": "listing-32.png",
+  "hero": "listing-31.png",
+  "plan_rooms": [
+    {
+      "name": "Dining Area",
+      "kind": "dining",
+      "size": "7'10\" x 8'0\"",
+      "repaired": false,
+      "x": 14.2,
+      "y": 33.4
+    },
+    {
+      "name": "Kitchen",
+      "kind": "kitchen",
+      "size": "10'7\" x 7'9\"",
+      "repaired": false,
+      "x": 36.5,
+      "y": 33.9
+    },
+    {
+      "name": "Bedroom",
+      "kind": "bedroom",
+      "size": "14'3\" x 9'11\"",
+      "repaired": true,
+      "x": 67.1,
+      "y": 36.3
+    },
+    {
+      "name": "Hall",
+      "kind": "hall",
+      "size": "3'5\" x 5'7\"",
+      "repaired": false,
+      "x": 68.6,
+      "y": 61.6
+    },
+    {
+      "name": "Living Room",
+      "kind": "living",
+      "size": "18'9\" x 12'4\"",
+      "repaired": false,
+      "x": 27.1,
+      "y": 68.3
+    },
+    {
+      "name": "Foyer",
+      "kind": "foyer",
+      "size": "6'2\" x 4'3\"",
+      "repaired": false,
+      "x": 57.7,
+      "y": 65.8
+    },
+    {
+      "name": "Bath",
+      "kind": "bath",
+      "size": "9'1\" x 4'6\"",
+      "repaired": false,
+      "x": 80.7,
+      "y": 67.6
+    }
+  ]
+}
