@@ -1,0 +1,947 @@
+{
+ "schemaVersion": 2,
+ "agent": {
+  "name": "Adrianna Wigzell",
+  "title": "REALTOR®",
+  "brokerage": "eXp Realty in Oregon",
+  "phone": "541-285-8217",
+  "url": "https://adriannawigzell.exprealty.com/"
+ },
+ "theme": {
+  "accent": "#c9922e"
+ },
+ "property": {
+  "mls": "355146663",
+  "status": "Active",
+  "address": "11490 SW Crown Dr #2",
+  "city": "King City",
+  "state": "OR",
+  "zip": "97224",
+  "price": 149900,
+  "beds": 1,
+  "baths": 1,
+  "sqft": 771,
+  "built": 1967,
+  "type": "Condo",
+  "hoa": 453,
+  "blurb": "A single-level 771 sq ft condo in the King City Civic Association — one bedroom, one bath, a new vinyl slider to a private patio, and a park-greenbelt view.",
+  "features": [
+   "Private patio + green space",
+   "55+ community: golf, pool, clubhouse",
+   "Carport available · park view",
+   "HOA covers water, sewer, cable, internet"
+  ],
+  "url": ""
+ },
+ "viewer": {
+  "hint": "Hover the home to explore",
+  "hintTouch": "Tap the home to explore",
+  "photoCrop": {
+   "x": 5.5,
+   "y": 5.5,
+   "w": 89,
+   "h": 91
+  }
+ },
+ "building": {
+  "image": "photos/listing-01.jpg",
+  "alt": "Front of the building at 11490 SW Crown Dr, King City",
+  "crop": {
+   "x": 8.5,
+   "y": 5,
+   "w": 86,
+   "h": 91.5
+  },
+  "zones": [
+   {
+    "unit": "u2",
+    "label": "Unit #2",
+    "rect": {
+     "x": 44,
+     "y": 31,
+     "w": 37,
+     "h": 44
+    }
+   }
+  ]
+ },
+ "units": {
+  "u2": {
+   "name": "Condo #2",
+   "plan": {
+    "image": "photos/listing-32.jpg",
+    "note": "Floor plan by CubiCasa. Measurements deemed highly reliable but not guaranteed.",
+    "crop": {
+     "x": 1.5,
+     "y": 6,
+     "w": 97,
+     "h": 77
+    },
+    "mask": [
+     {
+      "x": 2.2,
+      "y": 46.5,
+      "w": 3.8,
+      "h": 6.5
+     },
+     {
+      "x": 94.6,
+      "y": 46.8,
+      "w": 3.8,
+      "h": 4.6
+     }
+    ],
+    "model": {
+     "size": [
+      1363,
+      940
+     ],
+     "walls": [
+      [
+       3.74,
+       7.66,
+       81.22,
+       0.32
+      ],
+      [
+       3.74,
+       7.98,
+       81.44,
+       1.6
+      ],
+      [
+       3.74,
+       9.57,
+       1.1,
+       5.43
+      ],
+      [
+       23.33,
+       9.57,
+       0.88,
+       6.06
+      ],
+      [
+       41.6,
+       9.57,
+       0.66,
+       6.38
+      ],
+      [
+       41.6,
+       15.96,
+       0.88,
+       1.28
+      ],
+      [
+       83.86,
+       9.57,
+       1.32,
+       9.89
+      ],
+      [
+       49.3,
+       9.57,
+       0.88,
+       26.49
+      ],
+      [
+       23.33,
+       27.13,
+       0.88,
+       8.94
+      ],
+      [
+       23.33,
+       36.06,
+       19.15,
+       0.96
+      ],
+      [
+       48.64,
+       36.06,
+       1.54,
+       1.28
+      ],
+      [
+       23.55,
+       37.02,
+       18.93,
+       0.32
+      ],
+      [
+       84.52,
+       39.57,
+       0.44,
+       0.32
+      ],
+      [
+       49.3,
+       37.34,
+       0.88,
+       6.38
+      ],
+      [
+       83.86,
+       39.89,
+       1.32,
+       3.83
+      ],
+      [
+       3.74,
+       32.23,
+       1.1,
+       12.13
+      ],
+      [
+       49.3,
+       43.72,
+       2.2,
+       0.96
+      ],
+      [
+       72.85,
+       43.72,
+       1.76,
+       0.96
+      ],
+      [
+       82.98,
+       43.72,
+       2.2,
+       1.28
+      ],
+      [
+       62.95,
+       43.72,
+       1.76,
+       1.28
+      ],
+      [
+       72.85,
+       44.68,
+       1.54,
+       0.32
+      ],
+      [
+       49.3,
+       44.68,
+       1.98,
+       0.32
+      ],
+      [
+       72.85,
+       45.0,
+       0.88,
+       6.7
+      ],
+      [
+       83.86,
+       45.0,
+       1.32,
+       6.7
+      ],
+      [
+       63.83,
+       45.0,
+       0.88,
+       7.66
+      ],
+      [
+       49.3,
+       45.0,
+       0.88,
+       7.66
+      ],
+      [
+       91.56,
+       51.06,
+       2.2,
+       1.91
+      ],
+      [
+       72.85,
+       51.7,
+       12.33,
+       1.28
+      ],
+      [
+       49.3,
+       52.66,
+       15.41,
+       0.96
+      ],
+      [
+       72.85,
+       52.98,
+       0.88,
+       0.96
+      ],
+      [
+       63.83,
+       53.62,
+       0.88,
+       0.64
+      ],
+      [
+       72.85,
+       62.23,
+       0.88,
+       0.64
+      ],
+      [
+       64.05,
+       62.55,
+       0.66,
+       0.32
+      ],
+      [
+       63.83,
+       62.87,
+       1.1,
+       0.96
+      ],
+      [
+       72.63,
+       62.87,
+       1.1,
+       1.28
+      ],
+      [
+       95.08,
+       52.34,
+       1.32,
+       15.96
+      ],
+      [
+       63.83,
+       63.83,
+       0.88,
+       4.47
+      ],
+      [
+       72.85,
+       64.15,
+       0.88,
+       4.15
+      ],
+      [
+       63.83,
+       68.3,
+       32.58,
+       1.91
+      ],
+      [
+       3.74,
+       65.11,
+       1.1,
+       14.36
+      ],
+      [
+       56.13,
+       68.3,
+       1.32,
+       11.49
+      ],
+      [
+       49.3,
+       68.3,
+       0.88,
+       11.49
+      ],
+      [
+       3.74,
+       79.47,
+       1.32,
+       0.32
+      ],
+      [
+       3.74,
+       79.79,
+       53.71,
+       1.6
+      ]
+     ],
+     "floor": [
+      [
+       4.84,
+       9.57,
+       18.49,
+       5.43
+      ],
+      [
+       24.21,
+       9.57,
+       17.39,
+       6.06
+      ],
+      [
+       3.74,
+       15.0,
+       19.59,
+       0.64
+      ],
+      [
+       42.26,
+       9.57,
+       7.04,
+       6.38
+      ],
+      [
+       3.74,
+       15.64,
+       37.86,
+       1.6
+      ],
+      [
+       42.48,
+       15.96,
+       6.82,
+       1.28
+      ],
+      [
+       50.18,
+       9.57,
+       33.68,
+       9.89
+      ],
+      [
+       50.18,
+       19.47,
+       34.78,
+       0.32
+      ],
+      [
+       3.74,
+       17.23,
+       45.56,
+       9.89
+      ],
+      [
+       3.74,
+       27.13,
+       19.59,
+       5.11
+      ],
+      [
+       24.21,
+       27.13,
+       25.09,
+       8.94
+      ],
+      [
+       4.84,
+       32.23,
+       18.49,
+       4.79
+      ],
+      [
+       42.48,
+       36.06,
+       6.16,
+       1.28
+      ],
+      [
+       4.84,
+       37.02,
+       18.71,
+       0.32
+      ],
+      [
+       50.18,
+       19.79,
+       35.0,
+       19.79
+      ],
+      [
+       50.18,
+       39.57,
+       34.34,
+       0.32
+      ],
+      [
+       50.18,
+       39.89,
+       33.68,
+       3.83
+      ],
+      [
+       4.84,
+       37.34,
+       44.46,
+       7.02
+      ],
+      [
+       74.61,
+       43.72,
+       8.36,
+       0.96
+      ],
+      [
+       51.5,
+       43.72,
+       11.45,
+       0.96
+      ],
+      [
+       74.39,
+       44.68,
+       8.58,
+       0.32
+      ],
+      [
+       51.28,
+       44.68,
+       11.67,
+       0.32
+      ],
+      [
+       85.18,
+       50.11,
+       0.44,
+       0.32
+      ],
+      [
+       85.18,
+       50.43,
+       0.66,
+       0.32
+      ],
+      [
+       85.18,
+       50.74,
+       0.88,
+       0.32
+      ],
+      [
+       85.18,
+       51.06,
+       5.28,
+       0.32
+      ],
+      [
+       73.73,
+       45.0,
+       10.12,
+       6.7
+      ],
+      [
+       85.18,
+       51.38,
+       5.5,
+       0.32
+      ],
+      [
+       91.12,
+       51.7,
+       0.44,
+       0.32
+      ],
+      [
+       85.18,
+       51.7,
+       5.72,
+       0.32
+      ],
+      [
+       93.76,
+       51.7,
+       0.44,
+       0.32
+      ],
+      [
+       93.76,
+       52.02,
+       0.66,
+       0.32
+      ],
+      [
+       50.18,
+       45.0,
+       13.65,
+       7.66
+      ],
+      [
+       93.76,
+       52.34,
+       0.88,
+       0.32
+      ],
+      [
+       85.18,
+       52.02,
+       6.38,
+       0.96
+      ],
+      [
+       93.76,
+       52.66,
+       1.32,
+       0.32
+      ],
+      [
+       3.74,
+       44.36,
+       45.56,
+       9.26
+      ],
+      [
+       64.71,
+       43.72,
+       8.14,
+       10.21
+      ],
+      [
+       73.73,
+       52.98,
+       21.35,
+       0.96
+      ],
+      [
+       3.74,
+       53.62,
+       60.09,
+       0.64
+      ],
+      [
+       64.71,
+       53.94,
+       30.37,
+       0.32
+      ],
+      [
+       3.74,
+       54.26,
+       91.34,
+       7.98
+      ],
+      [
+       3.74,
+       62.23,
+       69.11,
+       0.32
+      ],
+      [
+       64.71,
+       62.55,
+       8.14,
+       0.32
+      ],
+      [
+       3.74,
+       62.55,
+       60.31,
+       0.32
+      ],
+      [
+       64.93,
+       62.87,
+       7.7,
+       0.96
+      ],
+      [
+       64.71,
+       63.83,
+       7.92,
+       0.32
+      ],
+      [
+       3.74,
+       62.87,
+       60.09,
+       2.23
+      ],
+      [
+       73.73,
+       62.23,
+       21.35,
+       6.06
+      ],
+      [
+       64.71,
+       64.15,
+       8.14,
+       4.15
+      ],
+      [
+       4.84,
+       65.11,
+       58.99,
+       3.19
+      ],
+      [
+       57.45,
+       68.3,
+       6.38,
+       1.6
+      ],
+      [
+       57.45,
+       69.89,
+       6.16,
+       0.32
+      ],
+      [
+       57.45,
+       70.21,
+       0.88,
+       0.32
+      ],
+      [
+       57.45,
+       70.53,
+       0.66,
+       0.32
+      ],
+      [
+       57.45,
+       70.85,
+       0.44,
+       0.32
+      ],
+      [
+       4.84,
+       68.3,
+       44.46,
+       11.17
+      ],
+      [
+       50.18,
+       68.3,
+       5.94,
+       11.49
+      ],
+      [
+       5.06,
+       79.47,
+       44.24,
+       0.32
+      ]
+     ]
+    }
+   },
+   "rooms": [
+    {
+     "id": "living",
+     "name": "Living Room",
+     "size": "18'9\" x 12'4\"",
+     "plan": {
+      "x": 27.1,
+      "y": 69
+     },
+     "photos": [
+      {
+       "src": "photos/listing-03.jpg",
+       "caption": "Living room toward the patio slider"
+      },
+      {
+       "src": "photos/listing-04.jpg",
+       "caption": "Living room, park-greenbelt view"
+      },
+      {
+       "src": "photos/listing-07.jpg",
+       "caption": "Living room toward the hall"
+      }
+     ]
+    },
+    {
+     "id": "dining",
+     "name": "Dining Area",
+     "size": "7'10\" x 8'0\"",
+     "plan": {
+      "x": 14.2,
+      "y": 33.5
+     },
+     "photos": [
+      {
+       "src": "photos/listing-08.jpg",
+       "caption": "Dining area and patio slider"
+      },
+      {
+       "src": "photos/listing-09.jpg",
+       "caption": "Dining area"
+      },
+      {
+       "src": "photos/listing-10.jpg",
+       "caption": "Dining area toward the kitchen"
+      },
+      {
+       "src": "photos/listing-11.jpg",
+       "caption": "Dining window"
+      }
+     ]
+    },
+    {
+     "id": "kitchen",
+     "name": "Kitchen",
+     "size": "10'7\" x 7'9\"",
+     "plan": {
+      "x": 36.5,
+      "y": 33
+     },
+     "photos": [
+      {
+       "src": "photos/listing-12.jpg",
+       "caption": "Kitchen"
+      },
+      {
+       "src": "photos/listing-13.jpg",
+       "caption": "Kitchen counters and dishwasher"
+      },
+      {
+       "src": "photos/listing-14.jpg",
+       "caption": "Kitchen sink and breakfast nook"
+      },
+      {
+       "src": "photos/listing-15.jpg",
+       "caption": "Range and refrigerator"
+      },
+      {
+       "src": "photos/listing-16.jpg",
+       "caption": "Kitchen toward the window"
+      },
+      {
+       "src": "photos/listing-17.jpg",
+       "caption": "Pantry shelving"
+      }
+     ]
+    },
+    {
+     "id": "foyer",
+     "name": "Foyer",
+     "size": "6'2\" x 4'3\"",
+     "plan": {
+      "x": 57.6,
+      "y": 65.5
+     },
+     "photos": [
+      {
+       "src": "photos/listing-02.jpg",
+       "caption": "Front entry"
+      },
+      {
+       "src": "photos/listing-05.jpg",
+       "caption": "Foyer from the living room"
+      }
+     ]
+    },
+    {
+     "id": "hall",
+     "name": "Hall",
+     "size": "3'5\" x 5'7\"",
+     "plan": {
+      "x": 68.7,
+      "y": 47
+     },
+     "photos": [
+      {
+       "src": "photos/listing-06.jpg",
+       "caption": "Hall to the bedroom"
+      },
+      {
+       "src": "photos/listing-20.jpg",
+       "caption": "Hall closets"
+      }
+     ]
+    },
+    {
+     "id": "bedroom",
+     "name": "Bedroom",
+     "size": "14'3\" x 9'11\"",
+     "plan": {
+      "x": 67,
+      "y": 38
+     },
+     "photos": [
+      {
+       "src": "photos/listing-18.jpg",
+       "caption": "Bedroom"
+      },
+      {
+       "src": "photos/listing-19.jpg",
+       "caption": "Bedroom closets"
+      },
+      {
+       "src": "photos/listing-21.jpg",
+       "caption": "Bedroom window and closets"
+      }
+     ]
+    },
+    {
+     "id": "bath",
+     "name": "Bath",
+     "size": "9'1\" x 4'6\"",
+     "plan": {
+      "x": 80.7,
+      "y": 66
+     },
+     "photos": [
+      {
+       "src": "photos/listing-22.jpg",
+       "caption": "Bathroom"
+      }
+     ]
+    },
+    {
+     "id": "patio",
+     "name": "Patio",
+     "size": "",
+     "plan": null,
+     "photos": [
+      {
+       "src": "photos/listing-23.jpg",
+       "caption": "Private covered patio"
+      },
+      {
+       "src": "photos/listing-24.jpg",
+       "caption": "Patio with greenbelt beyond"
+      }
+     ]
+    },
+    {
+     "id": "grounds",
+     "name": "Grounds",
+     "size": "",
+     "plan": null,
+     "photos": [
+      {
+       "src": "photos/listing-25.jpg",
+       "caption": "Building rear"
+      },
+      {
+       "src": "photos/listing-26.jpg",
+       "caption": "Patio side of the building"
+      },
+      {
+       "src": "photos/listing-27.jpg",
+       "caption": "Community green"
+      },
+      {
+       "src": "photos/listing-28.jpg",
+       "caption": "Community patio"
+      },
+      {
+       "src": "photos/listing-29.jpg",
+       "caption": "Pond and gardens"
+      },
+      {
+       "src": "photos/listing-30.jpg",
+       "caption": "Building front"
+      },
+      {
+       "src": "photos/listing-31.jpg",
+       "caption": "Front entry walk"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "clips": {},
+ "tour": {
+  "type": "rooms",
+  "walkthroughUrl": "",
+  "embedUrl": ""
+ },
+ "disclaimer": "Floor plan and photos are from the active listing. The layout is not a survey."
+}
