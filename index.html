@@ -217,6 +217,43 @@ body.dx-fs{overflow:hidden}
   .face{--sz:104px}
 }
 
+/* ---------- hero legibility: light text on a deeper scrim ---------- */
+.hero-bg::after{background:linear-gradient(180deg,rgba(10,8,6,.66),rgba(10,8,6,.56) 42%,rgba(10,8,6,.82))}
+.hero .eyebrow,.hero .hero-role{color:#f6e2b3;text-shadow:0 1px 2px rgba(0,0,0,.75),0 0 16px rgba(0,0,0,.6)}
+.hero .hero-role{font-weight:600}
+.hero .btn-ghost{color:#fff;background:rgba(10,8,6,.38);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.85);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero .lst span{color:rgba(255,255,255,.88)}
+
+/* ---------- header nav ---------- */
+header .brand{text-decoration:none;color:inherit}
+.nav{display:none;gap:clamp(14px,2.2vw,30px)}
+.nav a{font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:10px 2px;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{color:var(--gold);border-bottom-color:var(--accent)}
+@media (min-width:900px){.nav{display:flex}}
+
+/* ---------- search ---------- */
+.find{background:var(--bg-2);border-bottom:1px solid var(--line)}
+.find-in{max-width:1040px;margin:0 auto;padding:44px var(--pad) 38px;text-align:center}
+.find .find-eyebrow{margin:0}
+.find h2{font:600 clamp(28px,4.8vw,40px)/1.1 var(--serif);margin:8px 0 22px;letter-spacing:-.01em}
+.find-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-items:end;text-align:left}
+.find-form label{display:flex;flex-direction:column;gap:6px;font:500 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
+.find-form select{appearance:none;-webkit-appearance:none;height:48px;padding:0 34px 0 14px;border:1px solid var(--line);border-radius:2px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23a8740f' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--ink);font:400 15px/1 var(--sans);letter-spacing:0;text-transform:none;width:100%;cursor:pointer}
+.find-form select:focus-visible,.find-form .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.find-form .btn{grid-column:1/-1;min-height:48px}
+.find-note{margin:18px auto 0;font-size:14px;color:var(--mut);max-width:60ch}
+.find-note a{color:var(--gold);text-underline-offset:3px}
+@media (min-width:900px){.find-form{grid-template-columns:1.5fr .7fr .7fr 1fr 1fr auto}.find-form .btn{grid-column:auto;padding:0 28px}}
+
+/* ---------- areas as links ---------- */
+.areas{display:flex;flex-wrap:wrap;gap:6px;max-width:none}
+.areas a{font:400 14.5px/1 var(--sans);color:var(--mut);text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);transition:color .2s,border-color .2s}
+.areas a:hover,.areas a:focus-visible{color:var(--gold);border-color:var(--accent)}
+.areas a[hidden]{display:none}
+.areas-more{margin-top:16px;font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:none;border:1px solid var(--gold);border-radius:2px;padding:13px 20px;cursor:pointer}
+.areas-more:hover{background:var(--accent);color:var(--accent-ink)}
+
 /* ---------- sections ---------- */
 .s{max-width:900px;margin:0 auto;padding:56px var(--pad)}
 .s h2{font:600 clamp(30px,5.4vw,44px)/1.08 var(--serif);margin:0 0 18px;letter-spacing:-.01em}
@@ -262,84 +299,26 @@ body.dx-fs{overflow:hidden}
 
 footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size:11.5px;line-height:1.75;letter-spacing:.04em;max-width:800px;margin:0 auto}
 
-.demo{max-width:900px;margin:0 auto;padding:56px var(--pad)}
-.demo h2{font:600 clamp(26px,4.6vw,38px)/1.12 var(--serif);margin:0 0 26px;letter-spacing:-.012em;color:var(--ink)}
-.demo h2::before{content:"";display:block;width:36px;height:2px;background:var(--accent);margin-bottom:18px}
-.demo .demo-tag{display:block;margin:0.5em 0 0;font:700 9.5px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:color-mix(in srgb,var(--card) 82%,var(--line));border:1px solid var(--line);border-radius:2px;padding:7px 10px;align-self:flex-start}
 
-.demo-grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);margin-bottom:22px}
-.demo-grid .pt{position:relative;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--bg-2);min-height:168px;display:grid;place-items:end;align-items:end;padding:10px 9px;cursor:default}
-.demo-grid .pt.wide{grid-column:1/-1;min-height:118px;padding:7px 9px;margin-bottom:18px}
-.demo-grid .pt .pt-name{position:absolute;left:8px;bottom:10px;font:500 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-shadow:0 1px 2px rgba(255,255,255,.35),0 1px 2px rgba(0,0,0,.35);text-shadow:0 1px 2px rgba(0,0,0,.35)}
-.demo-grid .pt .pt-list{position:relative;font:700 12px/1.1 var(--sans);letter-spacing:.04em;color:var(--gold);text-shadow:0 1px 2px rgba(0,0,0,.35);margin-top:2px;display:block}
-.demo-grid .pt.wide .pt-name{color:#fff}
 
-.demo .row{position:relative;margin-bottom:18px;border:1px solid var(--line);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;background:var(--card)}
-.demo .row .row-head{position:absolute;top:0;left:0;right:0;padding:9px 14px;font:500 10.5px/1.3 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--ink);background:linear-gradient(90deg,rgba(247,240,227,.86),rgba(247,240,227,.86) 72%,transparent);z-index:2}
-.demo .row .row-head .demo-tag{position:relative;display:inline-block;vertical-align:middle;background:var(--gold);color:#fff;padding:4px 8px;border-radius:2px;margin-left:8px;font-weight:700;letter-spacing:.08em;text-transform:none;text-shadow:none}
-.demo .row .row-head .demo-tag.reduced{background:#c0392b;color:#fff}
-.demo .row .row-head .demo-tag.listed,.demo .row .row-head .demo-tag.water{background:#c0392b;color:#fff}
-.demo .row-steps{position:relative;display:grid;gap:10px;grid-template-columns:repeat(4,1fr);margin-top:0;padding-top:32px;flex:1}
-.demo .row-card{position:relative;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--bg-2);min-height:0}
-.demo .row-card .rc-img{position:absolute;inset:0;height:150px;background:linear-gradient(135deg,#e9e3d4,#c9bfa0);background-size:80px 80px;background-repeat:no-repeat;background-position:0 0;box-shadow:inset 0 0 0 1px rgba(168,116,15,.18);overflow:hidden}
-.demo .row-card .rc-img::after{content:"";position:absolute;left:8px;top:6px;font:700 9px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:#c9922e;padding:3px 6px;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.35)}
-/* demo image spots — pure placeholders, no photos yet */
-.demo .row-card .rc-img.post-river,.demo .row-card .rc-img.post-condo,.demo .row-card .rc-img.post-lake,.demo .row-card .rc-img.post-modernh{background:linear-gradient(135deg,#2f5d8a,#1d3a5a);background:rgba(40,80,120,.8)}
-.demo .row-card .rc-img.post-river::before{content:"";display:block;position:absolute;left:0;right:0;bottom:0;height:64px;background:linear-gradient(180deg,rgba(120,180,140,.45),rgba(90,140,120,.30));background-size:800px 480px;background-repeat:no-repeat;background-position:0 28px}
-.demo .row-card .rc-img.post-water,.demo .row-card .rc-img.post-condo,.demo .row-card .rc-img.post-modernh,.demo .row-card .rc-img.post-beaverton{background:linear-gradient(180deg,#bcd4e6,#86a9c8);}
-.demo .row-card .rc-img.post-condo{background:linear-gradient(180deg,#cfe0ee 0%,#a9c3d6 70%,#6f8fb5 100%)}
-.demo .row-card .rc-img.post-modernh{background:linear-gradient(135deg,#e0e7ef,#c9d3df);}
-.demo .row-card .rc-img.post-lake{background:linear-gradient(180deg,#cfe0ee 0%,#a9c3d6 70%,#6f8fb5 100%)}
-.demo .row-card .rc-img.post-modernh,.demo .row-card .rc-img.post-condo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:84px;background:linear-gradient(180deg,rgba(122,170,200,.30),rgba(90,135,180,.22));}
-.demo .row-card .rc-img.post-water::after,.demo .row-card .rc-img.post-condo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:linear-gradient(180deg,rgba(120,180,140,.40),rgba(80,130,120,.30))}
-.demo .row-card .rc-img.post-modernh,.demo .row-card .rc-img.post-condo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:84px;background:linear-gradient(180deg,rgba(122,170,200,.30),rgba(90,135,180,.22));}
-.demo .row-card .rc-img.post-modernh,.demo .row-card .rc-img.post-bend::after{content:"";position:absolute;left:0;right:0;bottom:0;height:84px;background:linear-gradient(180deg,rgba(122,170,200,.30),rgba(90,135,180,.22))}
-.demo .row-card .rc-img.post-beaverton,.demo .row-card .rc-img.post-modernh::after{background:linear-gradient(180deg,rgba(122,170,200,.30),rgba(90,135,180,.22))}
 
-.demo .row-card .rc-body{padding:10px 9px;margin-top:12px}
-.demo .row-card .rc-price{display:flex;justify-content:space-between;align-items:center;font:700 14px/1.2 var(--sans);letter-spacing:.01em;color:var(--ink);margin-bottom:6px}
-.demo .row-card .rc-price .price{display:block;color:var(--gold)}
-.demo .row-card .rc-meta{display:flex;gap:10px;flex-wrap:wrap;font:500 10.5px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);justify-content:space-between}
-.demo .row-card .rc-comp{margin-top:10px;padding-top:6px;font:400 9.5px/1.35 var(--sans);letter-spacing:.04em;color:var(--mut);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:4px}
 
-#demo-about p{margin:0 0 11px;max-width:64ch}
-#demo-about p:first-child{background:linear-gradient(180deg,rgba(201,146,46,.10),transparent);padding:0 2px;color:var(--gold);font-weight:600}
-#demo-areas{max-width:780px;margin:0 auto;padding:34px var(--pad);text-align-center}
-#demo-areas h2{font:600 clamp(24px,5vw,38px)/1.12 var(--serif);margin:0 0 18px;letter-spacing:-.012em;color:var(--ink);text-align:center}
-#demo-areas h2::before{content:"";display:block;width:36px;height:2px;background:var(--accent);margin:18px auto 18px}
-#demo-areas .demo-areas{font:400 14px/2.1 var(--sans);color:var(--mut);max-width:780px;margin:14px auto 18px;letter-spacing:.04em;text-align:center}
-#demo-areas .demo-areas span{display:inline-block;white-space:nowrap;margin:0 2px 3px}
-#demo-areas .demo-showmore{display:inline-block;margin:16px 0 2px;font:500 11px/1.5 var(--sans);letter-spacing:.06em;text-decoration:none;color:var(--gold);border:1px solid var(--gold);border-radius:2px;padding:7px 14px}
-#demo-areas .demo-showmore:hover{filter:brightness(1.08)}
 
-#demo-rows .row h2{font-size:12px;margin:0}
-.demo .row .row-head .demo-tag.reduced{background:#c0392b;color:#fff}
 
 /* ---- mobile typography fixes: listing cards + property types ---- */
-.demo .row .row-head{position:relative;background:none;padding:14px 16px 0;font:600 11px/1.3 var(--sans);letter-spacing:.24em;color:var(--gold)}
-.demo .row-steps{padding:14px 12px 12px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (min-width:760px){.demo .row-steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.demo .row-card{display:flex;flex-direction:column;min-width:0}
-.demo .rc-tag{align-self:flex-start;margin:10px 0 0 10px;padding:4px 8px;border-radius:2px;background:var(--gold);color:#fff;font:700 9.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase}
-.demo .rc-tag.reduced,.demo .rc-tag.listed,.demo .rc-tag.water{background:#b23a2c}
-.demo .row-card .rc-body{margin-top:0;padding:10px 10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.demo .row-card .rc-price{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0;font:600 15px/1.2 var(--sans);overflow-wrap:anywhere}
-.demo .row-card .rc-price .price{font:700 17px/1.2 var(--sans);color:var(--gold)}
-.demo .row-card .rc-meta{display:flex;flex-direction:column;gap:3px;justify-content:flex-start;font:500 10.5px/1.35 var(--sans);letter-spacing:.1em}
-.demo .row-card .rc-comp{display:block;margin-top:4px;padding-top:8px;font:400 11px/1.4 var(--sans);letter-spacing:.02em;overflow-wrap:anywhere}
-.demo-grid .pt{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;place-items:initial;gap:3px;padding:12px}
-.demo-grid .pt .pt-img{position:absolute;inset:0}
-.demo-grid .pt .pt-name,.demo-grid .pt .pt-list{position:relative;z-index:1;left:auto;bottom:auto;text-shadow:none}
-.demo-grid .pt .pt-name{font:600 11px/1.25 var(--sans);letter-spacing:.1em;color:var(--ink)}
-.demo-grid .pt.wide .pt-name{color:var(--ink)}
-.demo-grid .pt .pt-list{font:700 12px/1.2 var(--sans);letter-spacing:.04em;color:var(--gold);margin:0}
 </style>
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
 
 <header>
-  <b id="brand">Adrianna Wigzell</b>
+  <a class="brand" href="#hero" aria-label="Adrianna Wigzell, home"><b id="brand">Adrianna Wigzell</b></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#search">Search homes</a>
+    <a href="#tour">3D tour</a>
+    <a href="#about">About</a>
+    <a href="#areas">Areas</a>
+  </nav>
   <a class="btn" href="#contact">Contact</a>
 </header>
 
@@ -372,6 +351,36 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
       <a class="btn" id="tour-btn" href="tour.html">Step inside</a>
       <a class="btn btn-ghost" href="#tour">About the listing</a>
     </div>
+  </div>
+</section>
+
+<section class="find" id="search" aria-labelledby="find-h">
+  <div class="find-in">
+    <p class="eyebrow find-eyebrow">Search Oregon homes</p>
+    <h2 id="find-h">Find your next home</h2>
+    <form class="find-form" id="find-form" action="https://adriannawigzell.exprealty.com/" method="get" target="_blank" rel="noopener">
+      <label><span>Type</span>
+        <select id="f-type" aria-label="Home type">
+          <option value="all">All home types</option>
+          <option value="1">Single family</option>
+          <option value="2">Condos</option>
+          <option value="31">Townhouse</option>
+          <option value="20">Manufactured</option>
+        </select></label>
+      <label><span>Beds</span>
+        <select id="f-beds" aria-label="Bedrooms"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select></label>
+      <label><span>Baths</span>
+        <select id="f-baths" aria-label="Bathrooms"><option value="0">Any</option><option value="1">1+</option><option value="1.5">1.5+</option><option value="2">2+</option><option value="2.5">2.5+</option><option value="3">3+</option></select></label>
+      <label><span>Min price</span>
+        <select id="f-min" aria-label="Minimum price"><option value="0">No min</option></select></label>
+      <label><span>Max price</span>
+        <select id="f-max" aria-label="Maximum price"><option value="100000000">No max</option></select></label>
+      <button class="btn" type="submit">Search homes</button>
+    </form>
+    <p class="find-note">Results open on Adrianna’s live MLS search. Or jump straight to
+      <a id="q-houses" href="#" target="_blank" rel="noopener">houses</a>,
+      <a id="q-condos" href="#" target="_blank" rel="noopener">condos</a>, or
+      <a href="#areas">browse by area</a>.</p>
   </div>
 </section>
 
@@ -414,24 +423,12 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
 
 <section class="vista" id="vista" aria-label="A life with a view">
   <div class="vista-stage" id="vista-stage"></div>
-  <span class="vista-credit">Photos · Unsplash</span>
   <div class="vista-cap">
     <p class="eyebrow" id="vista-eyebrow">A life with a view</p>
     <h2 id="vista-title">Million-dollar views, from the comfort of home</h2>
     <p class="vs" id="vista-sub"></p>
   </div>
   <div class="vista-dots" id="vista-dots" role="tablist" aria-label="Slideshow"></div>
-</section>
-
-<section class="demo" id="demo-property-types">
-  <h2>Property types</h2>
-  <div class="demo-grid"></div>
-  <span class="demo-tag">Placeholder deck</span>
-</section>
-
-<section class="demo" id="demo-rows">
-  <div></div>
-  <span class="demo-tag">Placeholder listings</span>
 </section>
 
 <section class="s" id="about">
@@ -463,17 +460,6 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
 
 <footer id="foot"></footer>
 
-<section class="demo" id="demo-about">
-  <h2>About (placeholder)</h2>
-  <div id="demo-about-t"></div>
-</section>
-
-<section class="demo" id="demo-areas">
-  <h2>Areas served (placeholder)</h2>
-  <p class="demo-areas" id="demo-areas-t"></p>
-  <a class="demo-showmore" href="#demo-areas">Show more</a>
-</section>
-
 <script src="content.js"></script>
 <script>
 (function(){
@@ -485,6 +471,7 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
   var md=document.querySelector('meta[name="description"]');
   if(md&&S.listing)md.setAttribute('content',S.name+', '+S.title+' with '+S.brokerage+'. A 3D walkthrough of '+S.listing.address+', '+S.listing.city+', '+S.listing.state+'.');
 
+  var BASE=(S.searchUrl||'https://adriannawigzell.exprealty.com/').replace(/\/?$/,'/');
   $('brand').textContent=S.name;
 
   /* headshot, with a gold monogram fallback */
@@ -542,7 +529,7 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
     function show(i){ load(i); load((i+1)%slides.length); if(cur>=0)slides[cur].classList.remove('on'); slides[i].classList.add('on'); cur=i; }
     function next(){ show((cur+1)%slides.length); }
     function run(){ if(reduce)return; clearInterval(timer); timer=setInterval(next,gap); }
-    show(Math.min(2,slides.length-1)); run();
+    show(Math.min(1,slides.length-1)); run();
     document.addEventListener('visibilitychange',function(){ if(document.hidden)clearInterval(timer); else run(); });
   })();
 
@@ -640,7 +627,40 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
   S.about.forEach(function(p){var el=document.createElement('p');el.textContent=p;$('about-t').appendChild(el);});
   S.services.forEach(function(s){var d=document.createElement('div');d.className='card';d.textContent=s;$('svc').appendChild(d);});
 
-  if(S.areas&&S.areas.length){$('areas-t').textContent=S.areas.join(' · ');}
+  if(S.areas&&S.areas.length){
+    var at=$('areas-t'), SHOW=36, extra=[];
+    S.areas.forEach(function(nm,i){
+      var a=document.createElement('a'); a.textContent=nm; a.target='_blank'; a.rel='noopener';
+      a.href=BASE+'areas/'+encodeURIComponent(nm.toLowerCase()).replace(/%20/g,'+');
+      if(i>=SHOW){a.hidden=true;extra.push(a);}
+      at.appendChild(a);
+    });
+    if(extra.length){
+      var more=document.createElement('button'); more.type='button'; more.className='areas-more';
+      more.textContent='Show all '+S.areas.length+' areas'; more.setAttribute('aria-expanded','false');
+      more.addEventListener('click',function(){ var open=more.getAttribute('aria-expanded')!=='true';
+        extra.forEach(function(a){a.hidden=!open;}); more.setAttribute('aria-expanded',open?'true':'false');
+        more.textContent=open?'Show fewer areas':'Show all '+S.areas.length+' areas'; });
+      at.parentNode.appendChild(more);
+    }
+  }
+
+  /* search bar -> Adrianna's live search, using the same parameters her own site uses */
+  var ALLTYPES=['1','2','20','31'];
+  function fill(id,vals){ var el=$(id); vals.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent='$'+Number(v).toLocaleString('en-US'); el.appendChild(o); }); }
+  var steps=[50000,75000,100000,125000,150000,175000,200000,250000,300000,350000,400000,450000,500000,600000,700000,800000,900000,1000000,1500000,2000000,3000000,5000000];
+  fill('f-min',steps); fill('f-max',steps);
+  function searchUrl(types,beds,baths,min,max){
+    return BASE+'?quick=1&display='+types.map(function(t){return '&types[]='+t;}).join('')+'&beds='+beds+'&baths='+baths+'&min='+min+'&max='+max+'&rtype=grid#rslt';
+  }
+  $('find-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=$('f-type').value, lo=+$('f-min').value, hi=+$('f-max').value;
+    if(lo&&hi<1e8&&lo>hi){ var x=lo; lo=hi; hi=x; }
+    window.open(searchUrl(t==='all'?ALLTYPES:[t],$('f-beds').value,$('f-baths').value,lo,hi),'_blank','noopener');
+  });
+  $('q-houses').href=searchUrl(['1'],0,0,0,100000000);
+  $('q-condos').href=searchUrl(['2'],0,0,0,100000000);
 
   S.testimonials=S.testimonials||[];
   if(S.testimonials.length){
@@ -668,82 +688,6 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
   }
 
   $('foot').textContent=S.name+' · '+S.title+' · '+S.brokerage+'. '+S.disclaimer+' Equal Housing Opportunity.';
-
-  // ----- demo deck (Option B) -----
-  var D=S.demo;
-  if(D&&D.propertyTypes){
-
-    var gt=$('demo-property-types'), dg=document.querySelector('#demo-property-types .demo-grid');
-    if(D.propertyTypes.length){
-      D.propertyTypes.forEach(function(pt){
-        var el=document.createElement('div');
-        el.className='pt'+(pt.wide?' wide':'');
-        var img=document.createElement('div'); img.className='pt-img'+(pt.wide?' pt-img-'+pt.name.toLowerCase().replace(/\s/g,'-')+' wide':'');
-        el.appendChild(img);
-        var nm=document.createElement('span'); nm.className='pt-name'; nm.textContent=pt.name;
-        el.appendChild(nm);
-        var ts=document.createElement('span'); ts.className='pt-list'; ts.textContent=pt.list;
-        el.appendChild(ts);
-        dg.appendChild(el);
-      });
-    }
-
-
-    var rg=$('demo-rows'), rgBody=document.querySelector('#demo-rows > div');
-    if(D.rows.length){
-      D.rows.forEach(function(rw){
-        var el=document.createElement('section');
-        el.className='row';
-        var hd=document.createElement('div'); hd.className='row-head';
-        hd.textContent=rw.eyebrow;
-        el.appendChild(hd);
-
-        var cols=document.createElement('div');
-        cols.className='row-steps';
-
-        rw.cards.forEach(function(cd){
-          var cr=document.createElement('div');
-          cr.className='row-card';
-          var ti=rw.tagsClass||'';
-          var tagTxt=rw.tagsText||'';
-          if(cd.tag){
-            var st=document.createElement('div');
-            st.className='rc-tag'+(ti?' '+ti:'');
-            st.textContent=cd.tag;
-            cr.appendChild(st);
-          }
-          var tb=document.createElement('div'); tb.className='rc-body';
-          var tr=document.createElement('div'); tr.className='rc-price';
-          var pn=document.createElement('span'); pn.className='place'; pn.textContent=cd.place;
-          var pr=document.createElement('span'); pr.className='price'; pr.textContent=cd.price;
-          tr.appendChild(pn); tr.appendChild(pr); tb.appendChild(tr);
-          var mt=document.createElement('div'); mt.className='rc-meta';
-          [cd.type,cd.size,cd.rooms].forEach(function(v){ if(v){ var x=document.createElement('span'); x.textContent=v; mt.appendChild(x); } });
-          tb.appendChild(mt);
-          if(cd.comp){ var tab=document.createElement('div'); tab.className='rc-comp'; tab.textContent=cd.comp; tb.appendChild(tab); }
-          cr.appendChild(tb);
-          cols.appendChild(cr);
-        });
-                            el.appendChild(cols);
-        rgBody.appendChild(el);
-      });
-    }
-
-    var dab=$('demo-about-t'), rows=$('demo-about').querySelector('div');
-    var at = document.createElement('div');
-    at.classList.add('demo-about-body');
-    if(D.demoAbout.length){
-      D.demoAbout.forEach(function(p){
-        var el=document.createElement('p');
-        el.textContent=p;
-        at.appendChild(el);
-      });
-    }
-    dab.appendChild(at);
-
-    var abt=$('demo-areas-t');
-    abt.textContent=D.demoAreas;
-  }
 })();
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
