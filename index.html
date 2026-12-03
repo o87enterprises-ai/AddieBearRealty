@@ -510,6 +510,20 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
     if(L.features&&L.features.length){ var ul=document.createElement('ul'); L.features.forEach(function(f){ var li=document.createElement('li'); li.textContent=f; ul.appendChild(li); }); b.appendChild(ul); }
   })();
 
+  /* the tour starts itself the first time it is mostly on screen (a single-unit listing has nothing to choose) */
+  (function(){
+    var fr=$('unit-frame'), ifr=$('unit-iframe'), began=false, tries=0;
+    function go(){
+      var T=ifr.contentWindow&&ifr.contentWindow.__template;
+      if(T&&T.begin){ T.begin(); return; }
+      if(++tries<80) setTimeout(go,300);            // the frame is still loading
+    }
+    if(!('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function(es,o){
+      if(!es[0].isIntersecting||began) return; began=true; o.disconnect(); go();
+    },{threshold:.6}).observe(fr);
+  })();
+
   /* full screen: a fixed overlay (works on iPhone too), Esc / button to leave */
   (function(){
     var fr=$('unit-frame'), open=$('unit-fs'), close=$('unit-x');

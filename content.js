@@ -135,8 +135,8 @@ window.SITE = {
   tour: {
     url: "tour/index.html",
     eyebrow: "3D walkthrough",
-    title: "Walk the condo, room by room",
-    body: "A first-person pass through the 771 sq ft floor plan, built from the listing photos and the published square footage. The layout is approximate — a way to get your bearings, not a measured survey.",
+    title: "Take the building apart, then walk it",
+    body: "Watch the building come apart — roof, walls and floor — then settle into the real 3D floor plan and step into each room. Built from the listing photos and the plan; the layout is approximate, not a measured survey.",
     cta: "Launch the 3D tour",
   },
 
