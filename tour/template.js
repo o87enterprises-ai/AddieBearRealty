@@ -4,6 +4,7 @@
    pushes in, then either plays an optional clip (listing.json "clips") or falls back to a code dive + dissolve.
    Nothing about a particular listing lives in this file; it all comes from listing.json (or ?data=other.json). */
 (function () {
+  if (/[?&]embed=1/.test(location.search)) document.documentElement.classList.add('embed-mode');
   var $ = function (id) { return document.getElementById(id); };
   var app = $('app');
   var DATA_URL = new URLSearchParams(location.search).get('data') ||

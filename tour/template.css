@@ -171,3 +171,8 @@ h1{font:600 clamp(30px,3.4vw,42px)/1.05 var(--serif);margin:0}
 #uLayer.d3{background:radial-gradient(1200px 800px at 38% 42%,#1d2750 0%,#0b1020 72%)}
 #uLayer.d3 #uPlane,#uLayer.d3 #dots{pointer-events:none}
 #app.d3[data-view="unit"] .disclaimer{color:#cdd3e6}
+
+/* embedded in another page (?embed=1): the host page has its own header */
+.embed-mode .top{display:none}
+.embed-mode .panel{top:0}
+@media (max-width:820px),(max-aspect-ratio:1/1){.embed-mode .panel{top:auto}}
