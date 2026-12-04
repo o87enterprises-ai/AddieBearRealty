@@ -161,17 +161,6 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 .unit-frame.fs .unit-fs{display:none}
 .unit-frame.fs .unit-x{display:inline-flex}
 body.unit-open{overflow:hidden}
-.unit-facts{margin:26px auto 0;display:grid;gap:22px;max-width:900px;text-align:left}
-.unit-facts .addr{font:600 clamp(20px,2.6vw,26px)/1.2 var(--serif);margin:0}
-.unit-facts .price{font:700 clamp(24px,3.4vw,32px)/1.1 var(--sans);color:var(--gold);margin:6px 0 10px}
-.unit-facts .specs{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.unit-facts .blurb{margin:14px 0 0;max-width:62ch;font-size:16px;line-height:1.65}
-.unit-facts ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;color:var(--mut);font-size:15px}
-.unit-facts li{position:relative;padding-left:16px}
-.unit-facts li::before{content:"·";position:absolute;left:4px;color:var(--accent);font-weight:700}
-.unit-links{display:flex;flex-wrap:wrap;gap:10px}
-.unit-note{margin:0;font-size:12.5px;color:var(--mut)}
-@media (min-width:900px){.unit-facts{grid-template-columns:1.3fr 1fr;align-items:start;gap:40px}.unit-links{flex-direction:column;align-items:stretch}.unit-links .btn{width:100%}}
 
 /* ---------- hero legibility: light text on a deeper scrim ---------- */
 .hero-bg::after{background:linear-gradient(180deg,rgba(10,8,6,.66),rgba(10,8,6,.56) 42%,rgba(10,8,6,.82))}
@@ -293,7 +282,7 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
 
     <div class="cta">
       <a class="btn" id="tour-btn" href="#tour">Step inside</a>
-      <a class="btn btn-ghost" href="#listing-facts">About the listing</a>
+      <a class="btn btn-ghost" href="#tour">About the listing</a>
     </div>
   </div>
 </section>
@@ -309,16 +298,6 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
       <iframe id="unit-iframe" title="Interactive 3D tour of the listing" loading="lazy" allow="fullscreen"></iframe>
       <button class="unit-fs" id="unit-fs" type="button" aria-label="View the tour full screen">⤢ Full screen</button>
       <button class="unit-x" id="unit-x" type="button" aria-label="Exit full screen">✕</button>
-    </div>
-    <div class="unit-facts" id="listing-facts">
-      <div id="facts-body"></div>
-      <div>
-        <div class="unit-links">
-          <a class="btn" id="facts-listing" href="#" target="_blank" rel="noopener noreferrer">View full listing ↗</a>
-          <a class="btn btn-ghost" id="facts-tour" href="#" target="_blank" rel="noopener noreferrer">Open the tour on its own page ↗</a>
-        </div>
-        <p class="unit-note" style="margin-top:14px">Floor plan and photos are from the active listing. The 3D layout is built from the plan and is not a survey.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -445,7 +424,6 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
     $('tour-title').textContent=S.tour.title;
     $('tour-body').textContent=S.tour.body;
     $('unit-iframe').src=S.tour.url+(S.tour.url.indexOf('?')<0?'?':'&')+'embed=1';
-    $('facts-tour').href=S.tour.url;
   }
 
   /* hero background slideshow — same vista photos, darkened, no controls */
@@ -495,19 +473,6 @@ footer{padding:34px var(--pad) 46px;text-align:center;color:var(--mut);font-size
     function go(i){ show(i); schedule(); }
     show(0); schedule();
     document.addEventListener('visibilitychange',function(){ if(document.hidden)clearInterval(timer); else schedule(); });
-  })();
-
-  /* listing facts under the tour */
-  (function(){
-    var b=$('facts-body'); if(L.url)$('facts-listing').href=L.url; else $('facts-listing').hidden=true;
-    function mk(tag,cls,txt){ var e=document.createElement(tag); if(cls)e.className=cls; e.textContent=txt; b.appendChild(e); return e; }
-    mk('p','addr',L.address+', '+L.city+', '+L.state+' '+L.zip);
-    mk('p','price','$'+L.price.toLocaleString('en-US'));
-    var sp=document.createElement('div'); sp.className='specs';
-    [L.beds+' bed',L.baths+' bath',L.sqft+' sq ft','Built '+L.built,'HOA $'+L.hoa+'/mo'].forEach(function(t){ var x=document.createElement('span'); x.textContent=t; sp.appendChild(x); });
-    b.appendChild(sp);
-    if(L.blurb)mk('p','blurb',L.blurb);
-    if(L.features&&L.features.length){ var ul=document.createElement('ul'); L.features.forEach(function(f){ var li=document.createElement('li'); li.textContent=f; ul.appendChild(li); }); b.appendChild(ul); }
   })();
 
   /* the tour starts itself the first time it is mostly on screen (a single-unit listing has nothing to choose) */
