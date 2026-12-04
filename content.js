@@ -33,42 +33,42 @@ window.SITE = {
     url: "https://adriannawigzell.exprealty.com/property/65-355146663-11490-sw-crown-dr-2-king-city-OR-97224",
     // Real street-view photo shown at the start of the teardown; it cross-
     // dissolves into the 3D model as you scroll. Empty = start on the model.
-    photo: "assets/home-real.jpg",
+    photo: "tour/photos/listing-01.jpg",
     // Photos shown in the "View Listing" overlay. Add local asset paths or
     // HTTPS URLs. The exterior shot is the fallback if this array is empty.
     photos: [
-      "assets/listing/listing-01.png",
-      "assets/listing/listing-02.png",
-      "assets/listing/listing-03.png",
-      "assets/listing/listing-04.png",
-      "assets/listing/listing-05.png",
-      "assets/listing/listing-06.png",
-      "assets/listing/listing-07.png",
-      "assets/listing/listing-08.png",
-      "assets/listing/listing-09.png",
-      "assets/listing/listing-10.png",
-      "assets/listing/listing-11.png",
-      "assets/listing/listing-12.png",
-      "assets/listing/listing-13.png",
-      "assets/listing/listing-14.png",
-      "assets/listing/listing-15.png",
-      "assets/listing/listing-16.png",
-      "assets/listing/listing-17.png",
-      "assets/listing/listing-18.png",
-      "assets/listing/listing-19.png",
-      "assets/listing/listing-20.png",
-      "assets/listing/listing-21.png",
-      "assets/listing/listing-22.png",
-      "assets/listing/listing-23.png",
-      "assets/listing/listing-24.png",
-      "assets/listing/listing-25.png",
-      "assets/listing/listing-26.png",
-      "assets/listing/listing-27.png",
-      "assets/listing/listing-28.png",
-      "assets/listing/listing-29.png",
-      "assets/listing/listing-30.png",
-      "assets/listing/listing-31.png",
-      "assets/listing/listing-32.png",
+      "tour/photos/listing-01.jpg",
+      "tour/photos/listing-02.jpg",
+      "tour/photos/listing-03.jpg",
+      "tour/photos/listing-04.jpg",
+      "tour/photos/listing-05.jpg",
+      "tour/photos/listing-06.jpg",
+      "tour/photos/listing-07.jpg",
+      "tour/photos/listing-08.jpg",
+      "tour/photos/listing-09.jpg",
+      "tour/photos/listing-10.jpg",
+      "tour/photos/listing-11.jpg",
+      "tour/photos/listing-12.jpg",
+      "tour/photos/listing-13.jpg",
+      "tour/photos/listing-14.jpg",
+      "tour/photos/listing-15.jpg",
+      "tour/photos/listing-16.jpg",
+      "tour/photos/listing-17.jpg",
+      "tour/photos/listing-18.jpg",
+      "tour/photos/listing-19.jpg",
+      "tour/photos/listing-20.jpg",
+      "tour/photos/listing-21.jpg",
+      "tour/photos/listing-22.jpg",
+      "tour/photos/listing-23.jpg",
+      "tour/photos/listing-24.jpg",
+      "tour/photos/listing-25.jpg",
+      "tour/photos/listing-26.jpg",
+      "tour/photos/listing-27.jpg",
+      "tour/photos/listing-28.jpg",
+      "tour/photos/listing-29.jpg",
+      "tour/photos/listing-30.jpg",
+      "tour/photos/listing-31.jpg",
+      "tour/photos/listing-32.jpg",
     ],
   },
 
@@ -117,26 +117,26 @@ window.SITE = {
   // Ambient lifestyle slideshow — decorative stock photos (not listings).
   // Crossfades slowly behind a short caption. Edit/reorder freely.
   vista: {
-    eyebrow: "A life with a view",
-    title: "Million-dollar views, from the comfort of home",
-    sub: "Coast, city, and country — the Oregon lifestyle, framed by the right front door.",
+    eyebrow: "Take a look around",
+    title: "The home, and the grounds around it",
+    sub: "Real photos of 11490 SW Crown Dr #2 and the King City Civic Association grounds.",
     interval: 5200,
     slides: [
-      { src: "assets/vista/01-home-dusk.jpg",      label: "Architectural home at dusk" },
-      { src: "assets/vista/02-alpine-view.jpg",    label: "Alpine sunrise above the clouds" },
-      { src: "assets/vista/03-bright-interior.jpg",label: "Open living, wall of glass" },
-      { src: "assets/vista/04-city-golden.jpg",    label: "City skyline, golden hour" },
-      { src: "assets/vista/05-pool-villa.jpg",     label: "Poolside villa" },
-      { src: "assets/vista/06-valley-meadow.jpg",  label: "Valley meadow at first light" },
-      { src: "assets/vista/07-home-sunset.jpg",    label: "Country estate, sunset" },
+      { src: "tour/photos/listing-01.jpg", label: "Front of the building" },
+      { src: "tour/photos/listing-08.jpg", label: "Living room, slider to the patio" },
+      { src: "tour/photos/listing-12.jpg", label: "Kitchen" },
+      { src: "tour/photos/listing-19.jpg", label: "Bedroom" },
+      { src: "tour/photos/listing-24.jpg", label: "Private covered patio" },
+      { src: "tour/photos/listing-28.jpg", label: "Community patio and garden" },
+      { src: "tour/photos/listing-29.jpg", label: "Pond and greenbelt" },
     ],
   },
 
   tour: {
     url: "tour/index.html",
     eyebrow: "3D walkthrough",
-    title: "Walk the condo, room by room",
-    body: "A first-person pass through the 771 sq ft floor plan, built from the listing photos and the published square footage. The layout is approximate — a way to get your bearings, not a measured survey.",
+    title: "Take the building apart, then walk it",
+    body: "Watch the building come apart — roof, walls and floor — then settle into the real 3D floor plan and step into each room. Built from the listing photos and the plan; the layout is approximate, not a measured survey.",
     cta: "Launch the 3D tour",
   },
 
@@ -150,64 +150,11 @@ window.SITE = {
   phone: "541-285-8217",
   officePhone: "888-814-9613",
   email: "",                       // the live site shows an envelope icon only; add the address here
-  areas: ["Albany", "Aloha", "Amity", "Ashland", "Aumsville", "Aurora", "Azalea", "Baker City", "Bandon", "Banks", "Beavercreek", "Beaverton", "Bend", "Blachly", "Blue River", "Boring", "Brightwood", "Brownsville", "Camas Valley", "Canby", "King City", "Tigard", "Tualatin", "Wilsonville"],
+  areas: ["Albany", "Aloha", "Amity", "Ashland", "Aumsville", "Aurora", "Azalea", "Baker City", "Bandon", "Banks", "Beavercreek", "Beaverton", "Bend", "Blachly", "Blue River", "Boring", "Brightwood", "Brownsville", "Camas Valley", "Canby", "Canyon City", "Canyonville", "Carlton", "Cave Junction", "Cheshire", "Chiloquin", "Clackamas", "Coburg", "Colton", "Coos Bay", "Coquille", "Corbett", "Cornelius", "Corvallis", "Cottage Grove", "Cove", "Crescent Lake", "Creswell", "Culver", "Dallas", "Damascus", "Days Creek", "Dayton", "Dayville", "Deadwood", "Depoe Bay", "Detroit", "Dexter", "Dorena", "Drain", "Dundee", "Eagle Creek", "Eagle Point", "Elgin", "Elkton", "Elmira", "Estacada", "Eugene", "Fairview", "Fall Creek", "Florence", "Forest Grove", "Gardiner", "Gaston", "Gervais", "Gladstone", "Glendale", "Gleneden Beach", "Glide", "Gold Hill", "Government Camp", "Grand Ronde", "Granite", "Grants Pass", "Gresham", "Haines", "Halfway", "Halsey", "Happy Valley", "Harrisburg", "Hillsboro", "Hubbard", "Idanha", "Idleyld Park", "Independence", "Island City", "Jacksonville", "Jefferson", "John Day", "Junction City", "Keizer", "King City", "Klamath Falls", "La Grande", "La Pine", "Lafayette", "Lake Oswego", "Lakeside", "Leaburg", "Lebanon", "Lincoln City", "Long Creek", "Lorane", "Lowell", "Madras", "Mapleton", "Marcola", "Mckenzie Bridge", "Mcminnville", "Medford", "Merlin", "Mill City", "Milwaukie", "Molalla", "Monmouth", "Monroe", "Monument", "Mount Vernon", "Mt. Angel", "Mulino", "Myrtle Creek", "Myrtle Point", "Newberg", "Newport", "North Bend", "North Plains", "North Powder", "Noti", "Oakland", "Oakridge", "Oregon City", "Otis", "Otter Rock", "Philomath", "Pleasant Hill", "Portland", "Powers", "Prairie City", "Reedsport", "Rhododendron", "Richland", "Riddle", "Rogue River", "Roseburg", "Salem", "Sandy", "Scappoose", "Scio", "Scotts Mills", "Scottsburg", "Seal Rock", "Selma", "Sheridan", "Sherwood", "Siletz", "Silverton", "Sisters", "South Beach", "Springfield", "St. Paul", "Stayton", "Sublimity", "Summerville", "Sumpter", "Sunriver", "Sutherlin", "Sweet Home", "Tenmile", "Tigard", "Toledo", "Triangle Lake", "Troutdale", "Tualatin", "Turner", "Umpqua", "Union", "Unity", "Veneta", "Vida", "Waldport", "Walton", "Welches", "West Linn", "Westfir", "Westlake", "White City", "Willamina", "Williams", "Wilsonville", "Winchester", "Winchester Bay", "Winston", "Wolf Creek", "Wood Village", "Woodburn", "Yachats", "Yamhill", "Yoncalla"],
   services: ["Buying", "Selling", "Exploring the market"],
   searchUrl: "https://adriannawigzell.exprealty.com/",
   social: {},                      // live site has Facebook, LinkedIn, Instagram icons; paste the URLs here
   accent: "#c9922e",      // bright gold: buttons, rules, accents
   blueprint: "#0a2a66",   // blueprint paper colour inside the 3D scene
   disclaimer: "All information provided is deemed reliable but is not guaranteed and should be independently verified. Listing data comes in part from the IDX program of RMLS™ of Portland, Oregon. Some properties which appear for sale may subsequently have sold or may no longer be available.",
-
-  // -------------------------------------------------------------------------
-  // Placeholder deck below the animation. Option B: not real listings — mock
-  // property-type cards, Our Listings / Just Listed / Just Reduced rows, a demo
-  // About paragraph, a demo Areas line, and a demo disclaimer, so the layout
-  // reads end to end. Swap these for the real listings copy when ready.
-  // -------------------------------------------------------------------------
-  demo: {
-    propertyTypes: [
-      { name: "Multi Family", list: "31 Listings" },
-      { name: "Houses",     list: "25,794 Listings" },
-      { name: "Land",       list: "1,000+ Listings" },
-      { name: "Condos",     list: "671 Listings", wide: true },
-    ],
-    rows: [
-      {
-        eyebrow: "Our Listings", title: "Our Listings",
-        cards: [
-          { tag: "FOR SALE", place: "Milton-Freewater", price: "$ 5,500,000", type: "Single Family", size: "1,896 SqFt", rooms: "3 Beds • 2 Baths", comp: "eXp Realty in Oregon" },
-          { tag: "WATER FRONT", place: "Lakeview", price: "$ 4,350,000", type: "Single Family", size: "1,896 SqFt", rooms: "3 Beds • 2 Baths", comp: "eXp Realty in Oregon" },
-          { tag: "WATERFRONT", place: "West Linn", price: "$ 4,700,000", type: "Single Family", size: "11,508 SqFt", rooms: "3 Beds • 13.5 Baths", comp: "eXp Realty in Oregon" },
-          { tag: "WATERFRONT", place: "Vancouver", price: "$ 3,495,000", type: "Condos", size: "4,019 SqFt", rooms: "3 Beds • 3.5 Baths", comp: "eXp Realty in Oregon" },
-        ],
-      },
-      {
-        eyebrow: "Just Listed", title: "Just Listed",
-        cards: [
-          { tag: "JUST LISTED", place: "Hillsboro", price: "$ 620,000", type: "Single Family", size: "1,490 SqFt", rooms: "3 Beds • 2 Baths", comp: "Markel Williams Sunset Corridor" },
-          { tag: "JUST LISTED", place: "Eugene", price: "$ 425,000", type: "Single Family", size: "1,862 SqFt", rooms: "4 Beds • 1.5 Baths", comp: "The Cooley Real Estate Group" },
-          { tag: "JUST LISTED", place: "Beaverton", price: "$ 479,900", type: "Single Family", size: "1,754 SqFt", rooms: "3 Beds • 2.5 Baths", comp: "MORE, Realty" },
-          { tag: "JUST LISTED", place: "Happy Valley", price: "$ 619,500", type: "Condos", size: "1,282 SqFt", rooms: "3 Beds • 2 Baths", comp: "Real Estate Network Group, LLC" },
-        ],
-      },
-      {
-        eyebrow: "Just Reduced", title: "Just Reduced",
-        cards: [
-          { tag: "REDUCED", place: "Eugene", price: "$ 550,000", type: "Single Family", size: "1,042 SqFt", rooms: "3 Beds • 2.5 Baths", comp: "Triple Oaks Realty LLC" },
-          { tag: "REDUCED", place: "Lake Oswego", price: "$ 759,000", type: "Condos", size: "843 SqFt", rooms: "2 Beds • 2 Baths", comp: "Berkshire Hathaway HomeServices NW Real Estate" },
-          { tag: "REDUCED", place: "Albany", price: "$ 660,000", type: "Single Family", size: "3,323 SqFt", rooms: "4 Beds • 3.5 Baths", comp: "Keller Realty, RMLS Powered" },
-          { tag: "REDUCED", place: "Beaverton", price: "$ 254,900", type: "Manufactured", size: "1,418 SqFt", rooms: "3 Beds • 2 Baths", comp: "Biyan City Realty" },
-        ],
-      },
-    ],
-    demoAbout: [
-      "Hi,",
-      "My name is Adrianna and I am a real estate agent with eXp Realty serving Eugene and the surrounding communities in Lane County.",
-      "I got into real estate because I care about the process feeling clear and manageable. Whether you're buying your first home, selling and moving on, or just exploring what's possible, my goal is to give you straightforward guidance, solid local knowledge, and the kind of communication that keeps you informed without the overwhelm.",
-      "I'm building my business with a focus on responsiveness, honesty, and treating every client like a person—not a transaction. Outside of work you'll usually find me staying active and enjoying time with family.",
-      "If you're thinking about a move, or just want to talk through the market, I'm happy to connect. Let's figure out the next step together.",
-    ],
-    demoAreas: "Albany · Aloha · Amity · Ashland · Aumsville · Aurora · Baker City · Bandon · Banks · Beaverton · Bend · Boring · Brooks · Brownsville · Burns · Canby",
-    demoFooterDisclaimer: "All information provided is deemed reliable but is not guaranteed and should be independently verified. IDX information is provided exclusively for consumers' personal, non-commercial use and may not be used for any purpose other than to identify prospective properties. Listing content is copyright © 2026 RMLS, Portland, Oregon. This is a placeholder; the live IDX feed is not connected.",
-  },
 };
